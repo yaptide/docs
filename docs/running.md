@@ -27,6 +27,23 @@ The Simulations Page consists of 3 main sections:
 
 ![Simulations Page](assets/running/simulations_page.png)
 
+### Gallery and List Views
+
+You can switch how the Simulations Archive is displayed using the view switcher in the top-right corner of the panel:
+
+- **Gallery view** *(4-square grid icon, default)* displays each simulation as a card with status badge, metadata chips, progress bar, timestamps, and action buttons.
+- **List view** *(horizontal lines icon)* displays all simulations in a compact table with columns for **Simulation**, **Status**, **Primaries & Tasks**, **Started**, **Duration**, and **Actions**, making it easier to scan multiple runs and compare execution times.
+
+In **List view**, click the arrow on the left side of any row to expand additional details for that simulation:
+
+- **Identification**: full Job ID (with a one-click copy button), full title, and source/server.
+- **Configuration**: simulator type, execution platform (`DIRECT` / `BATCH`), input type, and metadata.
+- **Timing**: exact start time, end time, and total duration.
+- **Execution Summary**: simulated vs. requested primaries (with completion percentage), finished/total tasks, and task state counts.
+- **Tasks Breakdown**: per-task table listing task number, state, primaries, timestamps, and ETA (shown for running simulations when available).
+
+All card actions are available directly from each list row (`Load Results` / `Go to Results`, `Cancel`, `Error Log`, `Input Files`, `Save to file`, `Load to editor`, and `Delete` / `Refresh`). Confirming `Load to editor` loads the simulation project into the 3D Editor and switches to the **Editor** tab. Both views share the same pagination and ordering controls (`Order by`, `On page`).
+
 ## Running the simulation
 
 === "SHIELD-HIT12A / FLUKA"
